@@ -1,0 +1,7 @@
+telethon
+python-dotenv
+asyncio
+aiofiles
+colorama
+tqdm
+qrcode[pil]
